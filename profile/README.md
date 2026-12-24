@@ -1,15 +1,16 @@
-<img src="hero.png" alt="Firmbudget plans consultants, tracks their time and shows the margin of each project. The product is being built." width="100%">
+<img src="hero.png" alt="Firmbudget plans consultants, tracks their time and shows the margin of each project." width="100%">
 
 <h1 align="center">Firmbudget: software for consulting companies</h1>
 
 <p align="center">
   Firmbudget plans your consultants, tracks their time and shows the margin of each project.<br>
-  <b>We are building the first version.</b> The pictures show our demo, with invented people, companies and amounts.
+  <a href="https://firmbudget.com">firmbudget.com</a> · <a href="https://firmbudget.com/en/try-the-demo/">Try the demo</a><br>
+  The pictures show our demo, with invented people, companies and amounts.
 </p>
 
-## Firmbudget will have ten modules
+## Firmbudget has ten modules that share the same data
 
-| | Module | What you will do with it |
+| | Module | What you do with it |
 |:-:|---|---|
 | <img src="icon-crm.png" alt="" width="32"> | **CRM** | Follow each sale from the first call to the signature. |
 | <img src="icon-proposals.png" alt="" width="32"> | **Proposals** | See the margin of a quote before you send it. |
@@ -42,4 +43,4 @@ It adds the work done, the signed work still to do and the open quotes, weighted
 
 ## En français
 
-Firmbudget est un logiciel pour les cabinets de conseil. Il planifie vos consultants, suit leurs temps et montre la marge de chaque mission. Nous développons la première version. Elle sera disponible en français et en anglais.
+Firmbudget est un logiciel pour les cabinets de conseil. Il planifie vos consultants, suit leurs temps et montre la marge de chaque mission. Le site et la démo sont disponibles en français : [firmbudget.com/fr](https://firmbudget.com/fr/).
