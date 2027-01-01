@@ -12,16 +12,16 @@
 
 | | Module | What you do with it |
 |:-:|---|---|
-| <img src="icon-crm.png" alt="" width="32"> | **CRM** | Follow each sale from the first call to the signature. |
-| <img src="icon-proposals.png" alt="" width="32"> | **Proposals** | See the margin of a quote before you send it. |
-| <img src="icon-projects.png" alt="" width="32"> | **Projects** | Compare the budget with the days done and the days still to do. |
-| <img src="icon-staffing.png" alt="" width="32"> | **Staffing** | Plan the whole company in one table and find a free consultant with the right skills. |
-| <img src="icon-time.png" alt="" width="32"> | **Timesheets** | Fill in the week from the staffing plan and send it for approval. |
-| <img src="icon-expenses.png" alt="" width="32"> | **Expenses** | Repay a receipt and add it to the client's invoice. |
-| <img src="icon-invoices.png" alt="" width="32"> | **Invoicing** | Prepare invoices from approved days or from an invoice schedule. |
-| <img src="icon-hr.png" alt="" width="32"> | **HR** | Manage leave, skills, reviews and recruitment. |
-| <img src="icon-subcontractors.png" alt="" width="32"> | **Subcontractors** | Compare their invoices with the days they entered. |
-| <img src="icon-reports.png" alt="" width="32"> | **Reports** | Forecast revenue and margin from the staffing plan. |
+| <img src="icon-crm.svg" alt="" width="32"> | **CRM** | Follow each sale from the first call to the signature. |
+| <img src="icon-proposals.svg" alt="" width="32"> | **Proposals** | See the margin of a quote before you send it. |
+| <img src="icon-projects.svg" alt="" width="32"> | **Projects** | Compare the budget with the days done and the days still to do. |
+| <img src="icon-staffing.svg" alt="" width="32"> | **Staffing** | Plan the whole company in one table and find a free consultant with the right skills. |
+| <img src="icon-time.svg" alt="" width="32"> | **Timesheets** | Fill in the week from the staffing plan and send it for approval. |
+| <img src="icon-expenses.svg" alt="" width="32"> | **Expenses** | Repay a receipt and add it to the client's invoice. |
+| <img src="icon-invoices.svg" alt="" width="32"> | **Invoicing** | Prepare invoices from approved days or from an invoice schedule. |
+| <img src="icon-hr.svg" alt="" width="32"> | **HR** | Manage leave, skills, reviews and recruitment. |
+| <img src="icon-subcontractors.svg" alt="" width="32"> | **Subcontractors** | Compare their invoices with the days they entered. |
+| <img src="icon-reports.svg" alt="" width="32"> | **Reports** | Forecast revenue and margin from the staffing plan. |
 
 ## The sales board shows the value of your open sales
 
